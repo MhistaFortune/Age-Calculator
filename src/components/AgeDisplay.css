@@ -1,0 +1,42 @@
+.age-display {
+    display: flex;
+    flex-direction: column;
+}
+
+.display-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.1;
+}
+
+.display-row h1 {
+    font-size: 104px;
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+    color: var(--black);
+}
+
+.animated-number {
+    font-size: 104px;
+    font-weight: 800;
+    font-style: italic;
+    color: var(--purple-500);
+}
+
+@media (max-width: 600px) {
+
+    .display-row h1,
+    .animated-number {
+        font-size: 56px;
+    }
+
+    .display-row {
+        gap: 8px;
+    }
+
+    .age-display {
+        gap: 0;
+    }
+}
